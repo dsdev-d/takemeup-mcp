@@ -1,8 +1,8 @@
 {
   "name": "takemeup",
   "displayName": "TakeMeUp.cv – CV & Resume Builder",
-  "version": "0.3.1",
-  "description": "CV and resume builder for Claude, powered by TakeMeUp.cv's hosted MCP server: write and edit CVs in the right format for each European country (14 languages), ATS-friendly templates, free ATS and GDPR checks, AI rewrite, cover letters, job matching, interview prep, translation, Europass and LinkedIn, a job application tracker and PDF/Word downloads — on your own TakeMeUp account and plan.",
+  "version": "0.3.2",
+  "description": "CV and resume builder for Claude, powered by TakeMeUp.cv's hosted MCP server: write and edit CVs in the right format for each European country (14 languages), ATS-friendly templates, free ATS and GDPR checks, AI rewrite, cover letters, job matching, interview prep, translation, Europass and LinkedIn, a job application tracker and PDF/Word downloads — on your own TakeMeUp account and plan. When you ask, its tools can also publish a CV at a public link or as an anonymised page, make a CV findable by recruiters and share your contact details with a recruiter you approve, and email you job alerts and follow-up reminders. They never pay or delete a CV or your account.",
   "author": {
     "name": "TakeMeUp.cv",
     "email": "contact@takemeup.cv",
@@ -28,7 +28,7 @@
     "europe",
     "mcp"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://takemeup.cv/en/guides/build-cv-with-claude",
   "supportUrl": "https://takemeup.cv/en/about",
   "privacyPolicyUrl": "https://takemeup.cv/en/privacy",

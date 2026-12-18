@@ -9,15 +9,6 @@
     "url": "https://github.com/dsdev-d/takemeup-mcp",
     "source": "github"
   },
-  "icons": [
-    {
-      "src": "https://takemeup.cv/logo-512.png",
-      "mimeType": "image/png",
-      "sizes": [
-        "512x512"
-      ]
-    }
-  ],
   "remotes": [
     {
       "type": "streamable-http",

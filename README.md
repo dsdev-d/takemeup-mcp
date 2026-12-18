@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/logo.png" alt="TakeMeUp.cv" width="96" height="96">
-</p>
-
 <h1 align="center">TakeMeUp.cv for Claude — CV &amp; Resume Builder</h1>
 
 <p align="center">
@@ -59,6 +55,21 @@ the server runs at TakeMeUp. You **sign in to TakeMeUp** (OAuth) the first time;
 | Jobs | `extract_takemeup_jd_from_url`, `list_my_takemeup_applications`, `get_takemeup_application`, `add_takemeup_application`, `update_takemeup_application` *changes data*, `subscribe_takemeup_job_alerts` |
 | Download and export | `get_takemeup_download_link` (a PDF or Word link valid 10 minutes), `export_takemeup_europass` (PRO) |
 | Sharing and recruiters | `create_takemeup_share_link` *changes data*, `get_takemeup_qr_code`, `create_takemeup_stealth_cv`, `revoke_takemeup_stealth_cv` *changes data*, `get_takemeup_get_found`, `set_takemeup_get_found` *changes data*, `answer_takemeup_recruiter` *changes data* |
+
+## What the tools can publish, send or change
+
+Most tools only read. These ones act beyond your own account, and Claude uses them only when you ask:
+
+- **Publish:** `create_takemeup_share_link` puts a CV at a public link or QR code that anyone with the link can open;
+  `create_takemeup_stealth_cv` publishes an anonymised copy of a CV (no name or contact details) on a public page for
+  recruiters. Both can be taken offline again (`create_takemeup_share_link` with `revoke`, `revoke_takemeup_stealth_cv`).
+- **Change who can find or contact you:** `set_takemeup_get_found` makes a CV findable by verified recruiters on
+  TakeMeUp, or hides it again; `answer_takemeup_recruiter` approves or declines a recruiter's request, and approving
+  shares your contact details with that recruiter.
+- **Send email (to you):** `subscribe_takemeup_job_alerts` signs you up for a weekly email of matching jobs; a follow-up
+  date set with `update_takemeup_application` makes TakeMeUp email you a reminder that day.
+- **Change your data:** the build, edit, template, translate and tracker tools create or overwrite CVs and tracked jobs
+  on your account.
 
 **Not possible through Claude, by design:** paying or changing your plan, deleting a CV or your account, and giving
 consent for TakeMeUp's AI processing. Those stay on the website.
