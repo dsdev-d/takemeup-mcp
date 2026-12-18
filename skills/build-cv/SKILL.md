@@ -6,11 +6,11 @@ argument-hint: "[target country or job]"
 
 # Build a CV with TakeMeUp
 
-Use the TakeMeUp MCP tools. If a tool says the user isn't signed in, tell them to run `/mcp`, choose **takemeup** and sign in to TakeMeUp (they can create a free account there), then try again.
+Use the TakeMeUp MCP tools. If a tool says the user isn't signed in, ask them to connect TakeMeUp in Claude and sign in to TakeMeUp (they can create a free account there), then try again.
 
 ## 1. Where is the CV going?
 
-Ask which country (and language) the CV is for, unless `$ARGUMENTS` or the conversation already says. Call `get_takemeup_locale_cv_rules` for that country and follow it: whether a photo, date of birth, nationality or marital status are expected, and the date format. Tell the user in one line what applies, for example that a German CV usually has a photo and a French one usually doesn't need a date of birth.
+Ask which country (and language) the CV is for, unless the user already said. Call `get_takemeup_locale_cv_rules` for that country and follow it: whether a photo, date of birth, nationality or marital status are expected, and the date format. Tell the user in one line what applies, for example that a German CV usually has a photo and a French one usually doesn't need a date of birth.
 
 ## 2. Start from what exists
 

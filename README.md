@@ -1,11 +1,8 @@
-<h1 align="center">TakeMeUp.cv for Claude — CV &amp; Resume Builder</h1>
+# TakeMeUp.cv for Claude: CV and Resume Builder
 
-<p align="center">
-  Build, check and tailor real CVs and resumes from Claude — in the right format for the country you're applying in.<br>
-  <a href="https://takemeup.cv/en/guides/build-cv-with-claude">How it works</a> ·
-  <a href="https://takemeup.cv">takemeup.cv</a> ·
-  <a href="https://takemeup.cv/en/privacy">Privacy</a>
-</p>
+Build, check and tailor real CVs and resumes from Claude, in the right format for the country you're applying in.
+
+[How it works](https://takemeup.cv/en/guides/build-cv-with-claude) · [takemeup.cv](https://takemeup.cv) · [Privacy](https://takemeup.cv/en/privacy)
 
 ---
 
@@ -22,8 +19,8 @@ plugin, Claude can:
 - give you a **PDF or Word download link** under your plan.
 
 This plugin connects Claude to TakeMeUp's **hosted** [Model Context Protocol](https://modelcontextprotocol.io) server,
-so Claude works on your actual CV on your TakeMeUp account instead of text in a chat. There's nothing to install or run:
-the server runs at TakeMeUp. You **sign in to TakeMeUp** (OAuth) the first time; Claude never sees your password.
+so Claude works on your actual CV on your TakeMeUp account instead of text in a chat. Nothing runs on your computer:
+the server runs at TakeMeUp. The first time, you **sign in to TakeMeUp** on TakeMeUp's own sign-in page.
 
 | | |
 | --- | --- |
@@ -76,7 +73,7 @@ consent for TakeMeUp's AI processing. Those stay on the website.
 
 ## What this plugin runs and sends
 
-- It runs nothing on your computer. It only tells Claude where TakeMeUp's MCP server is (`.mcp.json`) and adds the four
+- It runs nothing on your computer. It only tells Claude the address of TakeMeUp's MCP server and adds the four
   skills above.
 - Claude sends your requests to `https://takemeup.cv/api/mcp`, signed in as you, and gets back the results — which can
   include your CV's personal data. TakeMeUp's own AI features run on TakeMeUp's servers with Anthropic as its processor,
@@ -84,22 +81,16 @@ consent for TakeMeUp's AI processing. Those stay on the website.
 - What Claude does with those results is handled by Anthropic under its own terms; it's not TakeMeUp's subprocessor and
   acts at your direction.
 - TakeMeUp keeps a record of each connected assistant (which one, when it was used, whether it can make changes) —
-  never its access tokens. See and disconnect assistants on your TakeMeUp account page under **Connected assistants**.
+  nothing more. See and disconnect assistants on your TakeMeUp account page under **Connected assistants**.
 - Limits: 120 requests per assistant per 10 minutes; the AI features keep their own daily limits.
 
 Full details: [Privacy policy — AI assistants you connect](https://takemeup.cv/en/privacy).
 
-## Install
+## Getting started
 
-In Claude Code:
-
-```
-/plugin marketplace add dsdev-d/takemeup-mcp
-/plugin install takemeup@takemeup
-```
-
-Then run `/mcp`, choose **takemeup** and sign in. Without the plugin you can add just the server:
-`claude mcp add --transport http takemeup https://takemeup.cv/api/mcp`.
+Add TakeMeUp.cv from Claude's plugin directory. The first time Claude uses a TakeMeUp tool, sign in to TakeMeUp when
+asked (you can create a free account there). The guide [Build your CV with Claude](https://takemeup.cv/en/guides/build-cv-with-claude)
+shows each step.
 
 ## Support
 

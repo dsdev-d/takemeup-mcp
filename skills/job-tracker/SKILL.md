@@ -5,7 +5,7 @@ description: Go through the user's TakeMeUp job tracker — what's waiting for a
 
 # Job tracker with TakeMeUp
 
-Use the TakeMeUp MCP tools. If the user isn't signed in, tell them to run `/mcp`, choose **takemeup** and sign in.
+Use the TakeMeUp MCP tools. If the user isn't signed in, ask them to connect TakeMeUp in Claude and sign in to TakeMeUp, then try again.
 
 1. `list_my_takemeup_applications`. Summarise by status — saved, applied, interviewing, offer, rejected — with counts, then list what needs attention first:
    - follow-ups due today or overdue (`nextActionAt`);

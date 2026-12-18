@@ -6,9 +6,9 @@ argument-hint: "[CV name]"
 
 # Check a CV with TakeMeUp
 
-Use the TakeMeUp MCP tools. If the user isn't signed in, tell them to run `/mcp`, choose **takemeup** and sign in.
+Use the TakeMeUp MCP tools. If the user isn't signed in, ask them to connect TakeMeUp in Claude and sign in to TakeMeUp, then try again.
 
-1. Pick the CV: `list_my_takemeup_cvs`, and ask which one if there are several (or use `$ARGUMENTS`).
+1. Pick the CV: `list_my_takemeup_cvs`, and ask which one if there are several (or use the one the user named).
 2. Run the free checks — they don't use AI and cost nothing:
    - `analyze_takemeup_cv_ats` — the 0–100 score and its findings.
    - `check_takemeup_cv_gdpr` — personal fields that are risky for the CV's country.
